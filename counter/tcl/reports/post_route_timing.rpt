@@ -1,0 +1,41 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Mon Oct 20 16:37:29 2025
+| Host         : hyperion running 64-bit Arch Linux
+| Command      : report_timing -sort_by group -max_paths 100 -path_type summary -file ./reports/post_route_timing.rpt
+| Design       : Counter
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Startpoint                     Endpoint                       Slack(ns)     
+----------------------------------------------------------------------------
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[21]/D          7.329         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[20]/D          7.440         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[17]/D          7.443         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[19]/D          7.464         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[18]/D          7.538         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[16]/D          7.554         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[13]/D          7.556         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[15]/D          7.577         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[14]/D          7.651         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[12]/D          7.667         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[9]/D           7.668         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[11]/D          7.689         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[10]/D          7.763         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[8]/D           7.779         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[5]/D           7.781         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[7]/D           7.802         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[6]/D           7.876         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[4]/D           7.892         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[3]/D           8.045         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[2]/D           8.105         
+CW/slow_CLK_reg[1]/C           CW/slow_CLK_reg[1]/D           8.458         
+CW/slow_CLK_reg[0]/C           CW/slow_CLK_reg[0]/D           8.690         
+
+
+
